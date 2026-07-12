@@ -1,0 +1,4 @@
+interface:
+  display_name: "GIF Meme Animator"
+  short_description: "Animate images into stable GIF meme loops"
+  default_prompt: "Use $animate-gif-meme with this image, action description, and frame count to create a stable sprite sheet and looping GIF."
